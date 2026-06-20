@@ -2,7 +2,7 @@
 ### 🚀 Never Stop Building| "không bỏ cuộc"
 
 <div align="center">
-  <img src="https://i.pinimg.com/736x/37/08/0d/37080d668d6ad4d0bb9744ad94dde367.jpg" width="150" style="border-radius: 50%; border: 3px solid #2bc4ff;" alt="Nguyễn Trần Gia Bảo"/>
+  <img src="https://i.pinimg.com/1200x/c9/70/79/c9707949e969fd0c80bb6d3c6eae2ae7.jpg" width="150" style="border-radius: 50%; border: 3px solid #2bc4ff;" alt="Nguyễn Trần Gia Bảo"/>
   <br/><br/>
   
   [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gnguyentran44@gmail.com)
@@ -29,45 +29,42 @@ Tôi là lập trình viên Backend chuyên về xử lý dữ liệu, tập tru
 
 | Phân Loại | Công Nghệ / Công Cụ |
 | :--- | :--- |
-| **Ngôn ngữ lập trình** | ![python](https://img.shields.io/badge/python-ED8B00?style=flat-square&logo=python&logoColor=white) ![pandas](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white) |
-| **Backend Frameworks** | ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=spring-boot&logoColor=white) ![Servlet](https://img.shields.io/badge/Servlet-Apache_Tomcat-F8DC75?style=flat-square&logo=apachetomcat&logoColor=black) ![Node.js / Express](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Go / Gin](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) |
-| **Cơ sở dữ liệu** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-00758F?style=flat-square&logo=mysql&logoColor=white) ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoft-sql-server&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) |
+| **Ngôn ngữ lập trình** | ![C](https://img.shields.io/badge/C-ED8B00?style=flat-square&logo=python&logoColor=white) ![python](https://img.shields.io/badge/python-ED8B00?style=flat-square&logo=python&logoColor=white) ![pandas](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)|
+| **Thư viện** | ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=spring-boot&logoColor=white) |
+| **Cơ sở dữ liệu** | ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoft-sql-server&logoColor=white)|
 | **Công cụ hỗ trợ & DevOps** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white) ![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black) ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white) |
-| **Testing** | ![JUnit](https://img.shields.io/badge/JUnit-25A162?style=flat-square&logo=junit5&logoColor=white) ![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white) |
-| **Frontend (Phục trợ)** | ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white) ![JSP](https://img.shields.io/badge/JSP-JavaServer_Pages-blue?style=flat-square) ![Thymeleaf](https://img.shields.io/badge/Thymeleaf-005F0F?style=flat-square&logo=thymeleaf&logoColor=white) ![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=flat-square&logo=vuedotjs&logoColor=4FC08D) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) |
-
 ---
 
 ### 📂 Dự Án Nổi Bật (Highlighted Projects)
 
 Dưới đây là các dự án cá nhân & thực hành hệ thống mà tôi đã tự tay thiết kế và phát triển:
 
-#### 1. 🛒 [E-Commerce RESTful API](https://github.com/ternal-qtri/ecommerce-api)
+#### 1. 🛒 [E-Commerce RESTful API](https://github.com/brian-Gbao)
 *Hệ thống API backend hoàn chỉnh cho ứng dụng mua sắm trực tuyến.*
-- **Công nghệ:** Node.js, ExpressJS, MongoDB, Mongoose, JWT, Stripe API, Postman
+**Công nghệ:** Node.js, ExpressJS, MongoDB, Mongoose, JWT, Stripe API, Postman
 - **Tính năng nổi bật:**
-  - Xác thực và phân quyền người dùng thông qua JWT (JSON Web Token) kèm cơ chế Refresh Token bảo mật.
-  - Quản lý sản phẩm (CRUD) tích hợp lọc giá, phân loại, tìm kiếm toàn văn và phân trang.
-  - Tích hợp Stripe API để thanh toán trực tuyến, xử lý bất đồng bộ trạng thái đơn hàng qua Stripe Webhook.
-  - Tăng cường bảo mật với các lớp lọc mã độc XSS và giới hạn tần suất yêu cầu (Rate Limiting).
+  -  **Bảo mật đa lớp** — Xác thực người dùng bằng JWT kết hợp Refresh Token tự động gia hạn, chống tấn công XSS và kiểm soát lưu lượng qua Rate Limiting.
+  -  **Quản lý sản phẩm thông minh** — Hỗ trợ CRUD đầy đủ với bộ lọc giá động, phân loại danh mục, tìm kiếm toàn văn (full-text search) và phân trang hiệu quả.
+  -  **Thanh toán thực chiến** — Tích hợp Stripe API xử lý giao dịch trực tuyến, lắng nghe Stripe Webhook để cập nhật trạng thái đơn hàng bất đồng bộ, không bỏ sót một sự kiện nào.
+  -  **Kiến trúc sạch & mở rộng được** — Codebase theo chuẩn MVC, dễ bảo trì và sẵn sàng scale khi traffic tăng đột biến.
 
-#### 2. 💬 [Real-time Chat System](https://github.com/ternal-qtri/realtime-chat-go)
-*Kiến trúc nhắn tin thời gian thực hiệu năng cao.*
-- **Công nghệ:** Golang, Gorilla WebSocket, Redis Pub/Sub, PostgreSQL, Docker
-- **Tính năng nổi bật:**
-  - Kết nối hai chiều thời gian thực (duplex communication) qua giao thức WebSocket.
-  - Hỗ trợ chat nhóm công khai và nhắn tin riêng trực tiếp (1-1).
-  - Đồng bộ hóa tin nhắn đa máy chủ (Horizontal Scaling) qua Redis Pub/Sub (Message Broker).
-  - Lưu trạng thái online/offline vào Redis và lưu lịch sử hội thoại lâu dài vào PostgreSQL.
+#### 2. 💬 [Real-time Chat System](https://github.com/brian-Gbao)
+Công nghệ: Golang, Gorilla WebSocket, Redis Pub/Sub, PostgreSQL, Docker
+Tính năng nổi bật:
+
+Kết nối hai chiều thời gian thực (duplex communication) qua giao thức WebSocket.
+Hỗ trợ chat nhóm công khai và nhắn tin riêng trực tiếp (1-1).
+Đồng bộ hóa tin nhắn đa máy chủ (Horizontal Scaling) qua Redis Pub/Sub (Message Broker).
+Lưu trạng thái online/offline vào Redis và lưu lịch sử hội thoại lâu dài vào PostgreSQL.
 
 ---
 
 ### 📬 Liên Hệ Và Kết Nối (Get in Touch)
 Tôi luôn chào đón các cơ hội thực tập, học tập và hợp tác dự án mới. Hãy liên hệ với tôi qua:
 
-- 📧 **Email:** [ternal.qtri@gmail.com](mailto:ternal.qtri@gmail.com)
-- 📞 **Điện thoại:** [0973346041](tel:0973346041)
-- 🌐 **Facebook:** [fb.com/qtri12th9](https://facebook.com/qtri12th9)
+- 📧 **Email:** [ternal.gnguyentran44@gmail.com](mailto:ternal.gnguyentran44@gmail.com)
+- 📞 **Điện thoại:** [0906534305](tel:0906534305)
+- 🌐 **Facebook:** [fb.com/NguyenTranGiaBao](https://facebook.com/giabao)
 
 ---
 <div align="center">
